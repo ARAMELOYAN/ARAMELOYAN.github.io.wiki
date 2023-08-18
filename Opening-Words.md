@@ -12,4 +12,4 @@ So, fasten your seatbelts, metaphorically speaking, as we ascend into the skies 
 
 Without further ado, let's take flight into the world of drones."
 
-**### Feel free to personalize and adapt these opening words to match your style and the tone you want to set for your presentation.**
+**Feel free to personalize and adapt these opening words to match your style and the tone you want to set for your presentation.**
