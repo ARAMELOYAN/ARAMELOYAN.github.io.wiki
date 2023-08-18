@@ -1,6 +1,6 @@
 Welcome to the PRESENTATION!
 
-"Good evening### ## # , ladies and gentlemen. Today, we're embarking on an exciting journey into the world of innovation, technology, and boundless possibilities. Imagine a device that soars gracefully through the skies, capturing breathtaking views, assisting in critical operations, and unlocking new dimensions of human capabilities. Welcome to the captivating realm of drones.
+"Good evening, ladies and gentlemen. Today, we're embarking on an exciting journey into the world of innovation, technology, and boundless possibilities. Imagine a device that soars gracefully through the skies, capturing breathtaking views, assisting in critical operations, and unlocking new dimensions of human capabilities. Welcome to the captivating realm of drones.
 
 In a world where technology continues to shape the way we live, work, and connect, drones have emerged as a testament to our insatiable curiosity and ingenuity. These unmanned aerial vehicles, often no larger than the palm of your hand or as sophisticated as a small aircraft, have redefined what's possible in industries ranging from photography to disaster response.
 
