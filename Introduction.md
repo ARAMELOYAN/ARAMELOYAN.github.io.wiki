@@ -1,11 +1,13 @@
 > ## Definition of Drones:
 Drones, also known as Unmanned Aerial Vehicles (UAVs), are autonomous or remote-controlled aircraft that can navigate through the air without a human pilot on board. They range in size from small handheld devices to large, sophisticated vehicles equipped with advanced sensors, cameras, and communication systems. Drones have gained immense popularity due to their diverse applications across various industries and their ability to perform tasks that were once challenging or dangerous for humans. In this presentation, we will explore the different types of drones, their components, how they work, applications, benefits, challenges, regulations, and the exciting future prospects they hold.
 ## Importance of Drones:
+
+***
 Drones have rapidly become a pivotal technology, revolutionizing numerous fields with their versatility and capabilities. Their ability to access remote or hazardous locations, capture high-resolution data, and perform tasks efficiently makes them indispensable in today's technological landscape.
 ## Various Applications:
 
-> * Aerial Photography and Videography:
-> Drones equipped with high-quality cameras capture stunning aerial images and videos for filmmaking, real estate marketing, tourism, and more.
+* Aerial Photography and Videography:
+Drones equipped with high-quality cameras capture stunning aerial images and videos for filmmaking, real estate marketing, tourism, and more.
 
 Surveillance and Security:
 Drones are employed for monitoring large areas, enhancing security at events, and aiding law enforcement agencies in search operations.
@@ -39,3 +41,6 @@ In remote areas with limited access, drones can deliver medical supplies like va
 
 Communication Networks:
 High-altitude drones are being developed to provide internet connectivity in remote regions and during emergencies.
+***
+
+***
