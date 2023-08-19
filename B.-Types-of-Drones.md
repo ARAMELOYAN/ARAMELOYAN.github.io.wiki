@@ -14,3 +14,4 @@ These drones strike a balance between portability and performance. They're commo
 ### Large Drones: 
 These drones are more advanced and capable of carrying heavier payloads. They are often used for commercial purposes such as cinematography, industrial inspections, and agricultural surveys.
 
+> ## Drone Classifications Based on Purpose:
