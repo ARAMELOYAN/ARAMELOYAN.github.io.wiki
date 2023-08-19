@@ -1,4 +1,4 @@
-> ## Classification based on size (nano, micro, mini, small, large)
+> ## Drone classification based on size (nano, micro, mini, small, large)
 ### Nano Drones: 
 These are the smallest drones, often palm-sized or smaller. They're typically used for indoor flying, educational purposes, or as toys. Due to their size, they have limited capabilities and shorter flight times.
 
