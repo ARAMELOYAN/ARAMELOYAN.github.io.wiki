@@ -1,5 +1,3 @@
-# Applications of Drones
-
 > ## Aerial Photography and Videography
 
 Drones have revolutionized the world of visual storytelling by offering a unique perspective from above. Aerial photography and videography, once reserved for costly equipment and helicopters, are now accessible to enthusiasts and professionals alike through the use of drones. Let's explore how drones have transformed these creative fields.
