@@ -58,7 +58,7 @@ Drones can easily cross national borders, creating challenges for harmonizing re
 
 In conclusion, addressing regulatory and legal challenges associated with drone usage requires collaboration between governments, industry stakeholders, and regulatory bodies. Striking a balance between innovation and safety, while considering privacy concerns and accountability, is vital to ensure the responsible and effective integration of drones into various sectors.
 
-### > ## Safety Concerns: Collision Risks and Air Traffic Management
+> ## Safety Concerns: Collision Risks and Air Traffic Management
 
 While drones offer immense potential, ensuring their safe integration into airspace and minimizing collision risks is paramount. Addressing safety concerns is crucial to prevent accidents and disruptions to both manned and unmanned aviation. Let's explore the safety challenges associated with drone usage, including collision risks and air traffic management.
 
